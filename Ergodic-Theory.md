@@ -1,0 +1,1 @@
+See:http://masi.cscs.lsa.umich.edu/~crshalizi/notabene/ergodic-theory.html
