@@ -1,0 +1,3 @@
+Ref: shannon_Prediction_and_Entropy_of_Printed_English.pdf
+
+Ref: An_Efficient_Universal_Prediction_Algorithm_for_Unkown_Source_with_limited_trainning_data.pdf
