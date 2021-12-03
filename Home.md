@@ -9,3 +9,8 @@ Welcome to the LotteryPrediction wiki!
 A solution is called a [universal prediction algorithm](https://github.com/yangboz/LotteryPrediction/wiki/Universal-Prediction-Algorithm) because it applied equally to all the processes within the class, and is not tailored to any one of them.
 
 More:http://masi.cscs.lsa.umich.edu/~crshalizi/notabene/universal-prediction.html
+
+## How can i install and use it!
+
+### Docker
+
