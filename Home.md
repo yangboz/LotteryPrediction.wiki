@@ -12,5 +12,19 @@ More:http://masi.cscs.lsa.umich.edu/~crshalizi/notabene/universal-prediction.htm
 
 ## How can i install and use it!
 
+### source code
+```
+git clone  https://github.com/yangboz/LotteryPrediction/
+```
+cd LotteryPrediction/services
+```
+pip install uvicorn fastapi fbprophet 
+
+```
+```
+uvicorn app.main:app --host 0.0.0.0 --port 80
+```
+then (swaggerUI)[http://localhost/docs]
+
 ### Docker
 
