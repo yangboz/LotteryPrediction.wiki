@@ -25,7 +25,6 @@ cd LotteryPrediction/services
 
 ```
 pip install uvicorn fastapi fbprophet 
-
 ```
 
 ```
