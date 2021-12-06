@@ -35,7 +35,9 @@ pip install uvicorn fastapi fbprophet
 uvicorn app.main:app --host 0.0.0.0 --port 80
 ```
 
-then (swaggerUI)[http://localhost/docs]
+then (swaggerUI)[http://localhost/docs] with example [lottery-data](https://github.com/yangboz/LotteryPrediction/blob/master/datasets/China-lottery-data-red-blue-balls/ds_2003_2017_y_blueball.csv)
+
+
 
 ### byDocker[WIP]
 
