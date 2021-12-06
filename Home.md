@@ -1,5 +1,7 @@
 Welcome to the LotteryPrediction wiki!
 
+![prophetofgod](https://raw.githubusercontent.com/yangboz/LotteryPrediction/master/v2-a9368226ff1e6ce2535d21ec6d386903_1440w.jpeg)
+
 **User Story:**
 
 **Given:** a single time series, perhaps a very long one, from a stochastic process which is basically unknown; perhaps merely that it is stationary and ergodic.
