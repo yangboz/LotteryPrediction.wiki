@@ -16,7 +16,7 @@ More:http://masi.cscs.lsa.umich.edu/~crshalizi/notabene/universal-prediction.htm
 
 ![swaggerUI](https://raw.githubusercontent.com/yangboz/LotteryPrediction/master/services/snapshotofLotteryPrediction.jpg)
 
-### source code
+### by source code, python3.7 required.
 ```
 git clone  https://github.com/yangboz/LotteryPrediction/
 ```
@@ -35,5 +35,5 @@ uvicorn app.main:app --host 0.0.0.0 --port 80
 
 then (swaggerUI)[http://localhost/docs]
 
-### Docker[WIP]
+### byDocker[WIP]
 
