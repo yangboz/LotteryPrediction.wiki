@@ -39,5 +39,15 @@ then (swaggerUI)[http://localhost/docs] with example [lottery-data](https://gith
 
 
 
-### byDocker[WIP]
+### by Docker
+```
+docker pull smartkit/lotteryprediction
+```
+```
+docker run -d -p 80:80 smartkit/lotteryprediction 
+```
+
+
+
+
 
