@@ -26,6 +26,9 @@ git clone  https://github.com/yangboz/LotteryPrediction/
 ```
 cd LotteryPrediction/services
 ```
+```
+conda install -c anaconda pystan
+```
 
 ```
 pip install uvicorn fastapi fbprophet 
